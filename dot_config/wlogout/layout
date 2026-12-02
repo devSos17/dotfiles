@@ -34,3 +34,9 @@
     "text" : "Hibernate",
     "keybind" : "h"
 }
+{
+    "label" : "lights",
+    "action" : "$HOME/.scripts/lights off",
+    "text" : "Lights off",
+    "keybind" : "o"
+}

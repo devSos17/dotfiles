@@ -22,7 +22,7 @@ hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + CTRL + ALT + BackSpace", hl.dsp.exec_cmd("wayland-logout"), { locked = true })
-hl.bind(mainMod .. " + BackSpace", hl.dsp.exec_cmd("wlogout"), { locked = true })
+hl.bind(mainMod .. " + BackSpace", hl.dsp.exec_cmd("wlogout -b 4"), { locked = true })
 
 --==============================================================================
 -- WORKSPACES
